@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doraemon Fan Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <div class="doraemon-face" aria-hidden="true">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="head">
+          <div class="face">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="nose"></div>
+            <div class="mouth"></div>
+            <div class="whiskers whisker1"></div>
+            <div class="whiskers whisker2"></div>
+            <div class="whiskers whisker3"></div>
+          </div>
+          <div class="collar"></div>
+          <div class="bell"></div>
+        </div>
+      </div>
+      <h1>Doraemon World</h1>
+    </div>
+    <nav class="main-nav">
+      <a href="#about">About</a>
+      <a href="#characters">Characters</a>
+      <a href="#gadgets">Gadgets</a>
+      <a href="#fun">Fun</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="section section--about">
+      <div class="content">
+        <h2>About Doraemon</h2>
+        <p>
+          Doraemon is a lovable blue robotic cat from the 22nd century who travels back
+          in time to help a boy named Nobita Nobi. With his magical pocket full of
+          gadgets, Doraemon makes everyday adventures extraordinary.
+        </p>
+        <p>
+          Explore the world of Doraemon, meet the characters, and discover gadgets that
+          can only exist in the future.
+        </p>
+      </div>
+    </section>
+
+    <section id="characters" class="section section--characters">
+      <div class="content">
+        <h2>Main Characters</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Doraemon</h3>
+            <p>The blue robot cat who helps Nobita with gadgets from his 4D pocket.</p>
+          </article>
+          <article class="card">
+            <h3>Nobita</h3>
+            <p>A kind but clumsy boy who often relies on Doraemon's gadgets to solve problems.</p>
+          </article>
+          <article class="card">
+            <h3>Shizuka</h3>
+            <p>Nobita's smart and caring friend who loves to play the violin.</p>
+          </article>
+          <article class="card">
+            <h3>Gian</h3>
+            <p>The strong but friendly bully who loves singing—whether anyone wants him to or not.</p>
+          </article>
+          <article class="card">
+            <h3>Suneo</h3>
+            <p>The clever show-off who always tries to impress his friends.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gadgets" class="section section--gadgets">
+      <div class="content">
+        <h2>Doraemon's Gadgets</h2>
+        <ul class="gadget-list">
+          <li><strong>Take-copter</strong> – Fly anywhere with this propeller on your head.</li>
+          <li><strong>Anywhere Door</strong> – Open a door to any place you want to go.</li>
+          <li><strong>Time Machine</strong> – Travel through time to the past or future.</li>
+          <li><strong>Memory Bread</strong> – Eat it to memorize anything instantly.</li>
+          <li><strong>Translator Jelly</strong> – Understand and speak any language.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="fun" class="section section--fun">
+      <div class="content">
+        <h2>Fun Stuff</h2>
+        <p>Try customizing your own gadget names and share the adventure with friends!</p>
+        <div class="fun-grid">
+          <div class="fun-card">
+            <h3>Gadget Name Generator</h3>
+            <p>Imagine a new gadget and give it a creative name.</p>
+            <div class="button-row">
+              <button type="button" id="generateBtn">Generate</button>
+              <button type="button" id="resetBtn">Reset</button>
+            </div>
+            <div class="output" id="gadgetOutput">Press generate to see a gadget name.</div>
+          </div>
+          <div class="fun-card">
+            <h3>Spot the Cat</h3>
+            <p>Find Doraemon hidden in the page! (Hint: he might be looking at you.)</p>
+            <div class="hint">Try clicking the bell...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with ❤️ for Doraemon fans.</p>
+    <p class="small">This page is fan-made and not affiliated with Fujiko F. Fujio.</p>
+  </footer>
+
+  <script>
+    const gadgets = [
+      "Dream Sketch",
+      "Time-Shifting Socks",
+      "Invisible Umbrella",
+      "Smile Seeds",
+      "Rewind Tape",
+      "Cloud Paint Brush",
+      "Miniature Lighthouse",
+      "Wishful Whistle",
+      "Pocket Mirror Portal",
+      "Mood Lantern"
+    ];
+
+    const output = document.getElementById('gadgetOutput');
+    const generateBtn = document.getElementById('generateBtn');
+    const resetBtn = document.getElementById('resetBtn');
+
+    function randomGadget() {
+      const index = Math.floor(Math.random() * gadgets.length);
+      output.textContent = gadgets[index];
+    }
+
+    generateBtn.addEventListener('click', randomGadget);
+    resetBtn.addEventListener('click', () => {
+      output.textContent = 'Press generate to see a gadget name.';
+    });
+  </script>
+</body>
+</html>
